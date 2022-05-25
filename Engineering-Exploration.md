@@ -1,0 +1,20 @@
+# Need Statement
+Fruit vendor wants a machine which will be able to sort the fruits based on color size and weight
+## 1.1Question and Answer
+|Sl.No|Question|Answer|Objectives/Function/Constraint|
+|-----|--------|------|-------------------------------|
+|1|What kind of machine do you want?|Sorting of fruits based on color or weight|Objective|
+|2|should the machine be automatic or manual?|Semi-automatic|Objectives|
+|3|What basis the sorting should be done?|Based on colour|Objectives|
+|4|What should be size of machine|Dimension:1.75ft*1,75ft*1.75ft|Constraint|
+|5|What should be the weight of machine|less than 2.5kg|Constraint|
+|6|Do you want portable or fixed|Portable|Objectives|
+|7|What is your budget|Within 3000|Constraint|
+|8|Should the machine be user friendly|Yes|objectives|
+|9|Do you want any asthetic design for it|Yes|Objectives|
+|10|Where do you want to install it|Vendor shop|Objective|
+|11| What should be the colour of machine?|Any colour|Objective|
+|12|What kind of shape do you prefer|Reatangle|Objectives|
+|13|How many fruits should be sort out per minute?|5 to 10|Constraint|
+|14|HOw long(hours) machine should work?|3 to 4 hours|Constraint|
+|15|What other features are you accepted?|better,if it has buzzer to alert|Function|  
