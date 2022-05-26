@@ -18,4 +18,14 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |13|How many fruits should be sort out per minute?|5 to 10|Constraint|
 |14|HOw long(hours) machine should work?|3 to 4 hours|Constraint|
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
+
+# 1.2 Basic survey and requirements
+| SI.NO | Observation from surveys | Requirements |
+|-------|--------------------------|--------------|
+|1.| Weight of machine | It should be easy to carry and transportable|
+|2.| No of operations | The machine should work fine for at least 8 to 10 attempts|
+|3.|cost|Machine should be built with minimum budget|
+|4.|Materials to be used |Materials used to build,must be non toxic|
+
+
  
