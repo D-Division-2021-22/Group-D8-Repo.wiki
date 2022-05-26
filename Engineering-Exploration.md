@@ -42,7 +42,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |05|Easy and fast work|
 
 ## Problem definition version 1.1
-Design a semi-automatic fruits sorting machine based on its colour,machine be easy and fast working,it should be portable and handy to the users
+Design a semi-automatic fruits sorting machine which dipenses the fruits according to the colour ,machine should be easy and fast working,it should be portable and handy to the users.
 
 ## 1.5Establish Function
 step1:Prepare a list of design functions
@@ -55,6 +55,7 @@ step1:Prepare a list of design functions
 |05|It should transfer the fruits to the respective containers|
 |06|It should indicate when storage is full|
 |07|It should indicates the presence of electricity|
+
 
 
  
