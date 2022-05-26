@@ -1,3 +1,0 @@
-## 2.1 Establishing Function
-|Sl.No|Functions|
-|-----|---------|
