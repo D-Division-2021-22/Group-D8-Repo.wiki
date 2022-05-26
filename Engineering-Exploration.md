@@ -17,4 +17,5 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |12|What kind of shape do you prefer|Reatangle|Objectives|
 |13|How many fruits should be sort out per minute?|5 to 10|Constraint|
 |14|HOw long(hours) machine should work?|3 to 4 hours|Constraint|
-|15|What other features are you accepted?|better,if it has buzzer to alert|Function| 
+|15|What other features are you accepted?|better,if it has buzzer to alert|Function|
+ 
