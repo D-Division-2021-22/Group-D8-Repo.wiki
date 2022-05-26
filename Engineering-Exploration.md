@@ -19,7 +19,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |14|HOw long(hours) machine should work?|3 to 4 hours|Constraint|
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
 
-# 1.2 Basic survey and requirements
+## 1.2 Basic survey and requirements
 | SI.NO | Observation from surveys | Requirements |
 |-------|--------------------------|--------------|
 |1.| Weight of machine | It should be easy to carry and transportable|
