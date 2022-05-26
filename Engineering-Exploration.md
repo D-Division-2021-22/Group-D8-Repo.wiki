@@ -19,15 +19,23 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |14|HOw long(hours) machine should work?|3 to 4 hours|Constraint|
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
 |16|It should work on battery or electricity?|Electricity|Function|
-|17|What should be the capacity of fruits dispenser|30
+|17|What should be the capacity of fruits dispenser|30 fruits|Constraint|
+
 
 ## 1.2 Basic survey and requirements
 | SI.NO | Observation from surveys | Requirements |
 |-------|--------------------------|--------------|
 |1.| Weight of machine | It should be easy to carry and transportable|
 |2.| No of operations | The machine should work fine for at least 8 to 10 attempts|
-|3.|cost|Machine should be built with minimum budget|
-|4.|Materials to be used |Materials used to build,must be non toxic|
+|3.|cost|built with minimum budget (around 3000)|
+|4.|Materials to be used |Materials used  must be non toxic|
+|5|Battery |should be rechargable and long lasting|
+
+## 1.3 Identifying Client's Objectives
+ Step 1:prepare a list of design Objective table 
+|Sl.No|objectives|
+|-----|----------|
+|1|
 
 
  
