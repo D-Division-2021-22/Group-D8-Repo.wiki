@@ -48,7 +48,14 @@ Design a semi-automatic fruits sorting machine based on its colour,machine be ea
 step1:Prepare a list of design functions
 |Sl.No|Functions|
 |-----|---------|
-|01|
+|01|It should detect the fruits|
+|02|It would be better,if it sense the rotten fruits|
+|03|It should sense fruits based on colour|
+|04|It should take the fruits from storage area to the sensing area|
+|05|It should transfer the fruits to the respective containers|
+|06|It should indicate when storage is full|
+|07|It should indicates the presence of electricity|
+
 
  
 
