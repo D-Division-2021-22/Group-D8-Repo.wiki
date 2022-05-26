@@ -35,7 +35,19 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
  Step 1:prepare a list of design Objective table 
 |Sl.No|objectives|
 |-----|----------|
-|1|
+|1|Machine should be semi automatic|
+|2|Machine should be portable|
+|3|Machine should be handy to the users|
+|4|It should differenciate based on fruit colour|
+|5|Easy and fast work|
+
+## Problem definition version 1.1
+Design a semi-automatic fruits sorting machine based on its colour,machine be easy and fast working,it should be portable and handy to the users
+
+
+
+
+ 
 
 
  
