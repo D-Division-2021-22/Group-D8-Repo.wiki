@@ -14,9 +14,9 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |09|Do you want any asthetic design for it|Yes|Objectives|
 |10|Where do you want to install it|Vendor shop|Objective|
 |11| What should be the colour of machine?|Any colour|Objective|
-|12|What kind of shape do you prefer|Reatangle|Objectives|
-|13|How many fruits should be sort out per minute?|5 to 10|Constraint|
-|14|HOw long(hours) machine should work?|3 to 4 hours|Constraint|
+|12|What kind of shape do you prefer|Rectangle|Objectives|
+|13|How many fruits should be sort out per minute?|4 to 5|Constraint|
+|14|HOw long(hours) machine should work?|3-4 hours|Constraint|## 
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
 |16|It should work on battery or electricity?|Electricity|Function|
 |17|What should be the capacity of fruits dispenser|30 fruits|Constraint|
@@ -41,8 +41,24 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |04|It should differenciate based on fruit colour|
 |05|Easy and fast work|
 
-## Problem definition version 1.1
-Design a semi-automatic fruits sorting machine which dipenses the fruits according to the colour ,machine should be easy and fast working,it should be portable and handy to the users.
+## Problem definition version 1.1:
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.
+
+## 1.4 Identify Constraints
+step:1 Prepare a list of design constraintrs.
+|Sl.No|Constraints|
+|-----|-----------|
+|01|Machine should weight around 3-4kgs|
+|02|Machine should sort at least 4-5 fruits per minute|
+|03|Machine should work for 3-4 hours continuosly|
+|04|dimension:5 cubic feet|
+|05|It must be made of non-toxic material|
+|06|Machine should sort one fruit at a time|
+|07|Capacity of fruit's dispenser is 30 fruits|
+|08|Cost of the machine should be within Rs:3000| 
+
+## Problem definition version 1.2:
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour, machine should be easy and fast working, it should be portable and handy to the users.machine must not exceed the volume of of 5 cubic feet, should be able to sort atleast 4-5 fruits per minute, budget to build the machine should not more than Rs:3000 and it should work 3-4 hours continuously.
 
 ## 1.5Establish Function
 step1:Prepare a list of design functions
