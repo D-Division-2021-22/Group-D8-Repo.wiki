@@ -44,7 +44,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 ## Problem definition version 1.1:
 Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.
 
-## Identify constraints 
+## 1.4 Identify constraints 
 step1: Prepare a list of design constraints
 
                                                     Table 4: Indetified constraints
