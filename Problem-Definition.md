@@ -54,13 +54,13 @@ step1: Prepare a list of design constraints
 |2.| Weight of the machine less then 2.5kg|
 |3.| Cost of the machine should be within 3000|
 |4.| Machine should sort minimun 5-6 fruits per minute|
-|5.| Machine should work for atleat 3-4 hours |
+|5.| Machine should work for atleast 3-4 hours |
 |6.| At a time we can add 1-2 Fruits depending upon the size |
 |7.| Capacity of fruit dispenser - 30|
 |8.| Machine should get ready within 60-75 days |
 
-### Problem definition version - 1.2
-Desing a fruit sorting machine of dimensions 1.75ft,1.75ft,1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs,it should sort minimun5-6fruits/min, machine should work for 3-4hours,machine should dispense 1-2fruits at a time, Machine should dispense 30 fruits and It should get ready within 60-75 days..
+### Problem definition version - 1.2:
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 1.75ft,1.75ft,1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs,it should sort minimun5-6fruits/min, machine should work for 3-4hours,machine should dispense 1-2fruits at a time, Machine should dispense 30 fruits and It should get ready within 60-75 days..
 
 
 ## 1.5Establish Function
@@ -74,6 +74,12 @@ step1:Prepare a list of design functions
 |05|It should transfer the fruits to the respective containers|
 |06|It should indicate when storage is full|
 |07|It should indicates the presence of electricity|
+
+## Problem definition version 1.3:
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 1.75ft,1.75ft,1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs,it should sort minimun5-6fruits/min, machine should work for 3-4hours,machine should dispense 1-2fruits at a time, Machine should dispense 30 fruits and It should get ready within 60-75 days. Machine should sense the fruits colour,Machine should indicate the user after sorting fruits process is completed and indicates when storage is full.
+
+
+
 
 # Activity 1
 | TEAMS | Function from user perspective | Functions from Designer perspective |
