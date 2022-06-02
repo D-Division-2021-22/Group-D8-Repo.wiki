@@ -81,21 +81,7 @@ Design a semi-automatic fruits sorting machine which dispenses the fruits accord
 
 
 
-# Activity 1
-| TEAMS | Function from user perspective | Functions from Designer perspective |
-|-------|--------------------------------|-------------------------------------|
-|1|Sorting machine | Collecting of fruits |
-|2|Machine should be semi-automatic | Advanced coding usage |
-|3|Aestheticdesign|Rechargable battery|
-|4|Detecting colour of fruit |It should give indication |
-|5|Portable|Defect removel|
-|6|    |Aligning |
-|7|    |Detecting the fruit|
-|8|    |Indicator|
-|9|    |Sorting based on colour|
-|10|    |Packeging|
-|11|    |Distributing|
-|12|    |Transporting|
+|
 
 
 
