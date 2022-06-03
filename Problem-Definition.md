@@ -81,7 +81,7 @@ Design a semi-automatic fruits sorting machine which dispenses the fruits accord
 
 
 
-|
+
 
 
 
