@@ -38,4 +38,16 @@
 |5|Sorting bins|![image](https://user-images.githubusercontent.com/105410094/172041073-0f19c939-4756-4ec9-b6fd-fb5da2468f44.png)Plastic sorting bins|![image](https://user-images.githubusercontent.com/105410094/172041094-cf533e8b-f2a2-4c48-9113-8539bab1dcd3.png) Cloth sorting bins |![image](https://user-images.githubusercontent.com/105410094/172041153-6f900d62-5d98-43b0-b9be-442f62589194.png)|![image](https://user-images.githubusercontent.com/105410094/172041165-1c4dffde-820b-4eec-b4c4-6ee8b9a2c416.png)|
 |6.|Process compilation indicator |![image](https://user-images.githubusercontent.com/105410094/172041196-4ae61e4e-0a5e-4e80-b59c-f9bcc6d54290.png) Buzzer |![image](https://user-images.githubusercontent.com/105410094/172041216-7a696065-fdeb-4c2e-814e-070c7bac95a8.png) LCD screen display|![image](https://user-images.githubusercontent.com/105410094/172041247-e8ebabd4-80fa-48a5-bfff-fae8f2038867.png)  LED display |![image](https://user-images.githubusercontent.com/105410094/172041260-5fa3770c-6fdd-4ced-b1e5-6547961c8a5a.png) Speakers|
 
+# 2.6 Concept Generation
+## 2.6.1 Concept 1.
+![WhatsApp Image 2022-06-05 at 10 52 16 PM (1)](https://user-images.githubusercontent.com/105410199/172062766-05bf7c51-07f2-45e8-ab8a-bf052a055a0a.jpeg)
+## 2.6.2 Concept 2.
+![WhatsApp Image 2022-06-05 at 10 52 16 PM](https://user-images.githubusercontent.com/105410199/172062812-9c546049-2c3e-4b80-b525-458840230c38.jpeg)
+## 2.6.3 Concept 3.
+![WhatsApp Image 2022-06-05 at 10 52 15 PM](https://user-images.githubusercontent.com/105410199/172062841-10d3b5c1-40e7-4b4f-9756-b567c8b4116d.jpeg)
+## 2.6.4 Concept 4.
+![WhatsApp Image 2022-06-05 at 1 32 02 PM](https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg)
+
+
+
 
