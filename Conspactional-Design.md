@@ -15,7 +15,7 @@
 |12|    |Transporting
 
 # 2.2 Function Tree
-![Screenshot (3)](https://user-images.githubusercontent.com/105409982/171254885-e53d9447-004a-45c1-a668-70900d3bc84c.png)
+![Screenshot (5)](https://user-images.githubusercontent.com/105410199/172046349-b0dee85a-0df3-4b3e-8764-c5995d3178ca.png)
 
 # Activity - 3 : Morphological Chart
 |Sl.no| Sub-functions| Means 1 | Means 2| Means 3| Means 4|
