@@ -16,6 +16,65 @@
 
 # 2.2 Function Tree
 ![Screenshot (3)](https://user-images.githubusercontent.com/105409982/171254885-e53d9447-004a-45c1-a668-70900d3bc84c.png)
+
+# Activity - 3 : Morphological Chart
+|Sl.no| Sub-functions| Means 1 | Means 2| Means 3| Means 4|
+|-----|--------------|---------|--------|--------|--------|
+|1.| Fruits passing mode|![image](https://user-images.githubusercontent.com/105410094/172040693-dcf65c21-13bc-495a-a945-57f0edaa19be.png) Flat conveyer belt |![image](https://user-images.githubusercontent.com/105410094/172040713-62883ee7-8a8e-4b56-b69a-2f89db7d7cf3.png) Curved Belt Conveyors|![image](https://user-images.githubusercontent.com/105410094/172040732-ffdfe135-47da-4bdd-9622-2b5b1085ccd0.png) Cleated Belt Conveyors|![image](https://user-images.githubusercontent.com/105410094/172040754-20dc5ce2-b46a-4faa-b5fe-0a660e4bc72e.png) Inclined conveyer belt |
+|2.|Motor used with conveyer belts|![image](https://user-images.githubusercontent.com/105410094/172040794-39b06c97-eae7-4a84-b79f-c647cd0197c8.png) DC motot|![image](https://user-images.githubusercontent.com/105410094/172040808-321d1695-1676-47a1-a0ad-733fd7008983.png) Stepper motor|![image](https://user-images.githubusercontent.com/105410094/172040813-4adf949e-2c4e-4f4b-b30a-011765df6c1f.png) Servo motor|![image](https://user-images.githubusercontent.com/105410094/172040829-8a67a3d4-e94f-4749-b848-554dc6d7b6cf.png) AC induction motor|
+|3.|Fruits sorting|![image](https://user-images.githubusercontent.com/105410094/172040849-4ab22bad-979b-4fcd-96f8-bf79e64d0ba7.png) Color sensor|![image](https://user-images.githubusercontent.com/105410094/172040864-1b326f2d-461b-4679-8631-a102159ad3de.png) Image sensing format|![image](https://user-images.githubusercontent.com/105410094/172040878-e566a588-080a-4554-a78b-ff2f8b276e46.png) Weight sensors|![image](https://user-images.githubusercontent.com/105410094/172040889-2d9bb9eb-83dd-42ca-990d-da6bb58c6a3d.png) Fruit counting sensor|
+|4.|Fruit color detection |![image](https://user-images.githubusercontent.com/105410094/172041030-ac4671d4-745b-4162-ad6e-f343305c4a5a.png) Image capturing chamber |![image](https://user-images.githubusercontent.com/105410094/172041045-93d2b76b-f99c-42e3-a109-20f8aac92912.png) Color Sensor with Arduino|
+|5|Sorting bins|![image](https://user-images.githubusercontent.com/105410094/172041073-0f19c939-4756-4ec9-b6fd-fb5da2468f44.png)Plastic sorting bins|![image](https://user-images.githubusercontent.com/105410094/172041094-cf533e8b-f2a2-4c48-9113-8539bab1dcd3.png) Cloth sorting bins |![image](https://user-images.githubusercontent.com/105410094/172041153-6f900d62-5d98-43b0-b9be-442f62589194.png)|![image](https://user-images.githubusercontent.com/105410094/172041165-1c4dffde-820b-4eec-b4c4-6ee8b9a2c416.png)|
+|6.|Process compilation indicator |![image](https://user-images.githubusercontent.com/105410094/172041196-4ae61e4e-0a5e-4e80-b59c-f9bcc6d54290.png) Buzzer |![image](https://user-images.githubusercontent.com/105410094/172041216-7a696065-fdeb-4c2e-814e-070c7bac95a8.png) LCD screen display|![image](https://user-images.githubusercontent.com/105410094/172041247-e8ebabd4-80fa-48a5-bfff-fae8f2038867.png)  LED display |![image](https://user-images.githubusercontent.com/105410094/172041260-5fa3770c-6fdd-4ced-b1e5-6547961c8a5a.png) Speakers|
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Sub system list
 |Sl.No|Sub System|Function of sub system|
 |-----|----------|----------------------|
