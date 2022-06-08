@@ -26,8 +26,8 @@
 # Activity 3:Interaction details
 |Dispense unit|Sensing unit|Sorting unit|Indication unit|
 |-------------|------------|------------|---------------|
-|Energy|     |    |      |
-|Data|      |      |      |
+|Energy|  -  |  -  |  -    |
+|Data|      |      |   -   |
 |Material|       |       |     |
 
 
