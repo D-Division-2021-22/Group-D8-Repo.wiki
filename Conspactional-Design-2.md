@@ -20,6 +20,9 @@
 |score(-)|0|11|0|0|0|
 |Total|30|7|0|27|39|
 
+# Concept Select
+![WhatsApp Image 2022-06-05 at 1 32 02 PM](https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg)
+
 # Activity 3:Interaction details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
