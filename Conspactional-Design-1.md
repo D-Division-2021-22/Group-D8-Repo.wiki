@@ -40,13 +40,13 @@
 
 # 2.6 Concept Generation
 ## 2.6.1 Concept 1(Aleena)
-![WhatsApp Image 2022-06-05 at 10 52 16 PM (1)](https://user-images.githubusercontent.com/105410199/172062766-05bf7c51-07f2-45e8-ab8a-bf052a055a0a.jpeg) 
+|<img src="https://user-images.githubusercontent.com/105410199/172062766-05bf7c51-07f2-45e8-ab8a-bf052a055a0a.jpeg" width="500" height="400">|
 ## 2.6.2 Concept 2.(Vidya)
-![WhatsApp Image 2022-06-05 at 10 52 16 PM](https://user-images.githubusercontent.com/105410199/172062812-9c546049-2c3e-4b80-b525-458840230c38.jpeg)
+|<img src="https://user-images.githubusercontent.com/105410199/172062812-9c546049-2c3e-4b80-b525-458840230c38.jpeg" width="500" height="400">|
 ## 2.6.3 Concept 3.(Veeresh)
-![WhatsApp Image 2022-06-05 at 10 52 15 PM](https://user-images.githubusercontent.com/105410199/172062841-10d3b5c1-40e7-4b4f-9756-b567c8b4116d.jpeg)
+|<img src="https://user-images.githubusercontent.com/105410199/172062841-10d3b5c1-40e7-4b4f-9756-b567c8b4116d.jpeg" width="500" height="400">|
 ## 2.6.4 Concept 4.(Ashmith)
-![WhatsApp Image 2022-06-05 at 1 32 02 PM](https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg)
+|<img src="https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg" width="500" height="400">|
 
 
 
