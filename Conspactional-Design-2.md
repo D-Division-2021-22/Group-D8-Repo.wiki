@@ -24,27 +24,27 @@
 ![WhatsApp Image 2022-06-05 at 1 32 02 PM](https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg)
 
 # Activity 3:Interaction details
-|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
-|-----------|-----------|-----------|-----------|
+|Dispense unit|Sensing unit|Sorting unit|Indication unit|
+|-------------|------------|------------|---------------|
 |Energy|     |    |      |
 |Data|      |      |      |
 |Material|       |       |     |
 
 
-|Subsystem 2|Subsystem 1|Subsystem 2|Subsystem 3|
-|-----------|-----------|-----------|-----------|
+|Sensing unit|Dispense unit|Sorting unit|Indication unit|
+|------------|-------------|------------|---------------|
 |Energy|      |           |         |
 |Data|       |           |       |
 |Material|        |         |      |
 
-|Subsystem 3|Subsystem 1|Subsystem 3|Subsystem 4|
-|-----------|-----------|-----------|-----------|
+|Sorting unit|Dispense unit|Sensing unit|Indication unit|
+|------------|-------------|------------|---------------|
 |Energy|       |        |       |
 |Data|        |    |       |
 |Material|       |       |      |
 
-|Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
-|-----------|-----------|-----------|-----------|
+|Indication unit|Dispense unit|Sensing unit|Sorting unit|
+|---------------|-------------|------------|------------|
 |Energy|       |         |       |
 |Data|         |         |        |
 |Material|      |       |       |
