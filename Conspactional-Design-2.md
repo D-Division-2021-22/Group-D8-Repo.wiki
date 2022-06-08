@@ -23,7 +23,7 @@
 # Activity 3:Interaction details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
-|Energy|      |    |      |
+|Energy|     |    |      |
 |Data|      |      |      |
 |Material|       |       |     |
 
