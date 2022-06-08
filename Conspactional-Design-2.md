@@ -21,33 +21,33 @@
 |Total|30|7|0|27|39|
 
 # Concept Select
-![WhatsApp Image 2022-06-05 at 1 32 02 PM](https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg)
+|<img src="https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg" width="700" height="600">|
 
 # Activity 3:Interaction details
 |Dispense unit|Sensing unit|Sorting unit|Indication unit|
 |-------------|------------|------------|---------------|
-|Energy|  -  |  -  |  -    |
-|Data|      |      |   -   |
-|Material|       |       |     |
+|Energy|  -  |  -  |  ✔   |
+|Data|     - |   -   |   ✔  |
+|Material|     -  |   ✔    |    - |
 
 
 |Sensing unit|Dispense unit|Sorting unit|Indication unit|
 |------------|-------------|------------|---------------|
-|Energy|      |           |         |
-|Data|       |           |       |
-|Material|        |         |      |
+|Energy|    -  |      -     |     -    |
+|Data|     -  |       ✔    |     ✔  |
+|Material|    -    |   ✔      |   -   |
 
 |Sorting unit|Dispense unit|Sensing unit|Indication unit|
 |------------|-------------|------------|---------------|
-|Energy|       |        |       |
-|Data|        |    |       |
-|Material|       |       |      |
+|Energy|    -   |     -   |   -    |
+|Data|      -  |   ✔ |      ✔ |
+|Material|  ✔     |      ✔ |  -    |
 
 |Indication unit|Dispense unit|Sensing unit|Sorting unit|
 |---------------|-------------|------------|------------|
-|Energy|       |         |       |
-|Data|         |         |        |
-|Material|      |       |       |
+|Energy|    ✔   |     -    |    -   |
+|Data|       ✔  |      ✔   |     ✔   |
+|Material|   -   |     -  |     -  |
 
 
 
