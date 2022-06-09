@@ -26,10 +26,9 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 | SI.NO | Observation from surveys | Requirements |
 |-------|--------------------------|--------------|
 |01| Weight of machine | It should be easy to carry and transportable|
-|02| No of operations | The machine should work fine for at least 8 to 10 attempts|
-|03|cost|built with minimum budget (around 3000)|
-|04|Materials to be used |Materials used  must be non toxic|
-|05|Battery |should be rechargable and long lasting|
+|02|cost|built with minimum budget (around 3000)|
+|03|Materials to be used |Materials used  must be non toxic|
+|04|Battery |should be rechargable and long lasting|
 
 ## 1.3 Identifying Client's Objectives
  Step 1:prepare a list of design Objective table 
