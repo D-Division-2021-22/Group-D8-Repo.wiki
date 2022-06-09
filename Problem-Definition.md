@@ -19,7 +19,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |14|HOw long(hours) machine should work?|4 hours|Constraint|## 
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
 |16|It should work on battery or electricity?|Electricity|Function|
-|17|What should be the capacity of fruits dispenser|30 fruits|Constraint|
+|17|What should be the capacity of fruits dispenser|25 fruits|Constraint|
 
 
 ## 1.2 Basic survey and requirements
@@ -44,9 +44,8 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.
 
 ## 1.4 Identify constraints 
-step1: Prepare a list of design constraints
 
-                                                    
+
 |Sl.no| Constraints|
 |-----|------------|
 |1.| Dimensions of the machine 1.75ft,1.75ft,1.75ft|
@@ -55,11 +54,11 @@ step1: Prepare a list of design constraints
 |4.| Machine should sort minimun 4 fruits per minute|
 |5.| Machine should work for atleast 4 hours |
 |6.| At a time we can add 1-2 Fruits depending upon the size |
-|7.| Capacity of fruit dispenser - 30|
+|7.| Capacity of fruit dispenser - 25|
 |8.| Machine should get ready within 70 days |
 
 ### Problem definition version - 1.2:
-Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 1.75ft,1.75ft,1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs,it should sort minimun 5 fruits/min, machine should work for 3-4hours,machine should dispense 4 fruits at a time, Machine should dispense 30 fruits and It should get ready within 70 days..
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 1.75ft,1.75ft,1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs, machine should work for 4hours,machine should dispense 4 fruits at a time, Machine should dispense 25 fruits and It should get ready within 70 days..
 
 
 ## 1.5Establish Function
