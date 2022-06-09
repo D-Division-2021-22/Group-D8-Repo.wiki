@@ -16,7 +16,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |11| What should be the colour of machine?|Any colour|Objective|
 |12|What kind of shape do you prefer|Rectangle|Objectives|
 |13|How many fruits should be sort out per minute?|4 |Constraint|
-|14|HOw long(hours) machine should work?|4 hours|Constraint|## 
+|14|How long(hours) machine should work?|4 hours|Constraint|## 
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
 |16|It should work on battery or electricity?|Electricity|Function|
 |17|What should be the capacity of fruits dispenser|25 fruits|Constraint|
