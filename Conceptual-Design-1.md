@@ -7,7 +7,7 @@
 |4|Detecting colour of fruit |It should give indication |
 |5|Portable|Defect removel|
 |6|Machine should works on electricity   |Aligning |
-|7|    |Detecting the fruit|
+|7|  less weight  |Detecting the fruit|
 |8|    |Indicator|
 |9|    |Sorting based on colour|
 |10|    |Distributing|
