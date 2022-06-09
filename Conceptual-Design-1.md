@@ -6,13 +6,12 @@
 |3|Aestheticdesign|Rechargable battery|
 |4|Detecting colour of fruit |It should give indication |
 |5|Portable|Defect removel|
-|6|Semi-automatic   |Aligning |
+|6|Machine should works on electricity   |Aligning |
 |7|    |Detecting the fruit|
 |8|    |Indicator|
 |9|    |Sorting based on colour|
-|10|    |Packeging|
-|11|    |Distributing|
-|12|    |Transporting
+|10|    |Distributing|
+|11|    |Transporting
 
 # 2.2 Function Tree
 ![Screenshot (5)](https://user-images.githubusercontent.com/105410199/172046349-b0dee85a-0df3-4b3e-8764-c5995d3178ca.png)
