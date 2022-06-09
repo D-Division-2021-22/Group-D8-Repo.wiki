@@ -13,12 +13,12 @@
 |-----------------|-------|--------|--------|--------|--------|
 |safety|9|-|datum|+|++|
 |Ease of use|7|+|datum|+|+|
-|portablity|5|0|datum|+|+|
+|portablity|5|+|datum|+|+|
 |Use of standard parts|6|++|datum|+|+|
 |cost|3|-|datum|0|+|
-|score(+)|0|19|0|27|39|
+|score(+)|0|24|0|27|39|
 |score(-)|0|11|0|0|0|
-|Total|30|7|0|27|39|
+|Total|30|13|0|27|39|
 
 # Concept Select
 |<img src="https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg" width="700" height="600">|
