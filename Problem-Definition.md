@@ -6,20 +6,20 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |01|What kind of machine do you want?|Sorting of fruits based on color or weight|Objective|
 |02|should the machine be automatic or manual?|Semi-automatic|Objectives|
 |03|What basis the sorting should be done?|Based on colour|Objectives|
-|04|What should be size of machine|Dimension:2ft,2ft,2ft.|Constraint|
-|05|What should be the weight of machine|less than 2.5kg|Constraint|
-|06|Do you want portable or fixed|Portable|Objectives|
-|07|What is your budget|Within 3000|Constraint|
-|08|Should the machine be user friendly|Yes|objectives|
-|09|Do you want any asthetic design for it|Yes|Objectives|
+|04|What should be size of machine?|Dimension:2ft,2ft,2ft.|Constraint|
+|05|What should be the weight of machine?|less than 2.5kg|Constraint|
+|06|Do you want portable or fixed.|Portable|Objectives|
+|07|What is your budget?|Within 3000|Constraint|
+|08|Should the machine be user friendly.|Yes|objectives|
+|09|Do you want any asthetic design for it.|Yes|Objectives|
 |10|Where do you want to install it|Vendor shop|Objective|
 |11| What should be the colour of machine?|Any colour|Objective|
-|12|What kind of shape do you prefer|Rectangle|Objectives|
+|12|What kind of shape do you prefer?|Rectangle|Objectives|
 |13|How many fruits should be sort out per minute?|4 |Constraint|
 |14|How long(hours) machine should work?|4 hours|Constraint|
 |15|What other features are you accepted?|better,if it has buzzer to alert|Function|
 |16|It should work on battery or electricity?|Electricity|Function|
-|17|What should be the capacity of fruits dispenser|25 fruits|Constraint|
+|17|What should be the capacity of fruits dispenser?|25 fruits|Constraint|
 
 
 ## 1.2 Basic survey and requirements
