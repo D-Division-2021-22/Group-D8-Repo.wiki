@@ -38,7 +38,7 @@
 |5|Process compilation indicator |![image](https://user-images.githubusercontent.com/105410094/172041196-4ae61e4e-0a5e-4e80-b59c-f9bcc6d54290.png) Buzzer |![image](https://user-images.githubusercontent.com/105410094/172041216-7a696065-fdeb-4c2e-814e-070c7bac95a8.png) LCD screen display|![image](https://user-images.githubusercontent.com/105410094/172041247-e8ebabd4-80fa-48a5-bfff-fae8f2038867.png)  LED display |![image](https://user-images.githubusercontent.com/105410094/172041260-5fa3770c-6fdd-4ced-b1e5-6547961c8a5a.png) Speakers|
 
 # 2.6 Concept Generation
-## 2.6.1 Concept 1(Aleena)
+## 2.6.1 Concept 1.(Aleena)
 |<img src="https://user-images.githubusercontent.com/105410199/172062766-05bf7c51-07f2-45e8-ab8a-bf052a055a0a.jpeg" width="500" height="400">|
 ## 2.6.2 Concept 2.(Vidya)
 |<img src="https://user-images.githubusercontent.com/105410199/172062812-9c546049-2c3e-4b80-b525-458840230c38.jpeg" width="500" height="400">|
