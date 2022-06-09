@@ -23,7 +23,7 @@
 # 2.4 Sub system list
 |Sl.No|Sub System|Function of sub system|
 |-----|----------|----------------------|
-|01|Dispensing unit|moveing of fruits to sensing area from dispenser|
+|01|Dispensing unit|moving of fruits to sensing area from dispenser|
 |02|Sensing unit|Aligning of fruits along sensor and sensing the fruits colour|
 |03|Sorting unit|Separation of fruits based on colour and convey to respective container|
 |04|Indication unit|Indicates when contaainer is full|
