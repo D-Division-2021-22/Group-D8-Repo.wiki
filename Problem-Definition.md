@@ -6,7 +6,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |01|What kind of machine do you want?|Sorting of fruits based on color or weight|Objective|
 |02|should the machine be automatic or manual?|Semi-automatic|Objectives|
 |03|What basis the sorting should be done?|Based on colour|Objectives|
-|04|What should be size of machine|Dimension:1.75ft*1,75ft*1.75ft|Constraint|
+|04|What should be size of machine|Dimension:1.75ft,1.75ft,1.75ft|Constraint|
 |05|What should be the weight of machine|less than 2.5kg|Constraint|
 |06|Do you want portable or fixed|Portable|Objectives|
 |07|What is your budget|Within 3000|Constraint|
@@ -48,7 +48,7 @@ Design a semi-automatic fruits sorting machine which dispenses the fruits accord
 
 |Sl.no| Constraints|
 |-----|------------|
-|1.| Dimensions of the machine 1.75ft*1.75ft*1.75ft|
+|1.| Dimensions of the machine 1.75ft,1.75ft,1.75ft|
 |2.| Weight of the machine less then 2.5kg|
 |3.| Cost of the machine should be within 3000|
 |4.| Machine should sort minimun 4 fruits per minute|
@@ -58,7 +58,7 @@ Design a semi-automatic fruits sorting machine which dispenses the fruits accord
 |8.| Machine should get ready within 70 days |
 
 ### Problem definition version - 1.2:
-Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 1.75ft*1.75ft*1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs, machine should work for 4hours,machine should dispense 4 fruits at a time, Machine should dispense 25 fruits and It should get ready within 70 days..
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,machine should be easy and fast working,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 1.75ft,1.75ft,1.75ft,Machine weighing less than 2.5kg, cost of the machine should be within 3000rs, machine should work for 4hours,machine should dispense 4 fruits at a time, Machine should dispense 25 fruits and It should get ready within 70 days..
 
 
 ## 1.5Establish Function
