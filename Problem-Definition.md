@@ -6,7 +6,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 |01|What kind of machine do you want?|Sorting of fruits based on color or weight|Objective|
 |02|should the machine be automatic or manual?|Semi-automatic|Objectives|
 |03|What basis the sorting should be done?|Based on colour|Objectives|
-|04|What should be size of machine?|Dimension:2ftx2ftx2ft.|Constraint|
+|04|What should be size of machine?|Dimension:2ft x 2ft x 2ft.|Constraint|
 |05|What should be the weight of machine?|less than 2.5kg|Constraint|
 |06|Do you want portable or fixed.|Portable|Objectives|
 |07|What is your budget?|Within Rs:3000|Constraint|
@@ -45,7 +45,7 @@ Design a semi-automatic fruits sorting machine which dispenses the fruits accord
 Step 1:Prepare a list of design constraints
 |Sl.no| Constraints|
 |-----|------------|
-|1.| Dimensions of the machine 2ftx2ftx2ft|
+|1.| Dimensions of the machine 2ft x 2ft x 2ft|
 |2.| Weight of the machine less then 2.5kg|
 |3.| Cost of the machine should be within RS:3000|
 |4.| Machine should sort minimun 1 fruit at a time|
@@ -55,7 +55,7 @@ Step 1:Prepare a list of design constraints
 |8.| Machine should get ready within 70 days |
 
 ### Problem definition version - 1.2:
-Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 2ftx2ftx2ft.Machine weighting less than 2.5kg, cost of the machine should be within Rs:3000, machine should work for 4hours,machine should dispense 1 fruit at a time, Machine should dispense 25 fruits and It should get ready within 70 days.
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 2ft x 2ft x 2ft.Machine weighting less than 2.5kg, cost of the machine should be within Rs:3000, machine should work for 4hours,machine should dispense 1 fruit at a time, Machine should dispense 25 fruits and It should get ready within 70 days.
 
 
 ## 1.5Establish Functions
@@ -71,7 +71,7 @@ Step 1:Prepare a list of design functions.
 |07|It should indicates the presence of electricity|
 
 ## Problem definition version 1.3:
-Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 2ftx2ftx2ft.Machine weighing less than 2.5kg, cost of the machine should be within Rs:3000,machine should work for 4hours,machine should dispense  1 fruit at a time, Machine should contain 25 fruits and It should get ready within 70 days. Machine should sense the fruits colour,Machine should indicate the user after sorting fruits process is completed and indicates when storage is full.
+Design a semi-automatic fruits sorting machine which dispenses the fruits according to the colour,it should be portable and handy to the users.Design a fruit sorting machine of dimensions 2ft x 2ft x 2ft.Machine weighing less than 2.5kg, cost of the machine should be within Rs:3000,machine should work for 4hours,machine should dispense  1 fruit at a time, Machine should contain 25 fruits and It should get ready within 70 days. Machine should sense the fruits colour,Machine should indicate the user after sorting fruits process is completed and indicates when storage is full.
 
 
 
