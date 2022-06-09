@@ -6,7 +6,7 @@
 |3|Aestheticdesign|Rechargable battery|
 |4|Detecting colour of fruit |It should give indication |
 |5|Portable|Defect removel|
-|6|    |Aligning |
+|6|Semi-automatic   |Aligning |
 |7|    |Detecting the fruit|
 |8|    |Indicator|
 |9|    |Sorting based on colour|
