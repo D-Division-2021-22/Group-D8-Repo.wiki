@@ -21,7 +21,8 @@
 |Total|30|13|0|27|39|
 
 # Concept Select
-|<img src="https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg" width="700" height="600">|
+|<img src="https://user-images.githubusercontent.com/105410199/181346622-9b83a50e-a881-4f63-a980-e06b3e7ef011.jpeg" width="500" height="400">|
+
 
 # Activity 3:Interaction details
 |Dispense unit|Sensing unit|Sorting unit|Indication unit|
