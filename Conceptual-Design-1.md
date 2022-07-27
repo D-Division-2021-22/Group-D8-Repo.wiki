@@ -42,7 +42,7 @@
 ## 2.6.3 Concept 3.(Veeresh)
 |<img src="https://user-images.githubusercontent.com/105410199/172062841-10d3b5c1-40e7-4b4f-9756-b567c8b4116d.jpeg" width="500" height="400">|
 ## 2.6.4 Concept 4.(Ashmith)
-|<img src="https://user-images.githubusercontent.com/105410199/172062855-eaa0653b-1398-4038-8577-7703bb4121f9.jpeg" width="500" height="400">|
+|<img src="https://user-images.githubusercontent.com/105410199/181346622-9b83a50e-a881-4f63-a980-e06b3e7ef011.jpeg" width="500" height="400">|
 
 
 
