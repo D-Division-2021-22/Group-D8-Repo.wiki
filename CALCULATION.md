@@ -1,9 +1,9 @@
 ### Conveyor belt
 
-length=50cm,
-bredth=10cm,
-thicness=0.5cm.
-Volume of conveyor blet:   v1=250cm^3.
+ length=50cm.
+ breadth=10cm.
+ thickness=0.5cm.
+ Volume of conveyor blet:   v1=250cm^3.
 
 ### Bearings
 
