@@ -36,7 +36,7 @@
           FOS=2.208*1.5=3.31
 
 ### Power
-      P=(2 * 3.142 * 60* 2.157)/60
-          P=15.51 Watts
+      P=(2 * 3.142 * 60* 2.208)/60
+          P=13.86Watts
 
             DC motor of 60 rpm with 12V adapter is required
