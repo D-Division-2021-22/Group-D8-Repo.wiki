@@ -6,7 +6,8 @@
 ![WhatsApp Image 2022-08-01 at 12 44 52 PM (2)](https://user-images.githubusercontent.com/105410094/182098195-37eff074-3cbd-4b34-a9a2-c79ce0ecf7f1.jpeg)
 
 3.
-![WhatsApp Image 2022-08-01 at 12 44 52 PM (3)](https://user-images.githubusercontent.com/105410094/182098327-7566b3d0-cbc5-4e53-a720-69f7fc7d700c.jpeg)
+![WhatsApp Image 2022-08-01 at 2 24 21 PM](https://user-images.githubusercontent.com/105410199/182111831-ab9accdb-64c1-4773-8aa9-01a85db2ce22.jpeg)
+
 
 4.
 ![WhatsApp Image 2022-08-01 at 12 44 51 PM (3)](https://user-images.githubusercontent.com/105410094/182098440-8c9487e1-21d5-4f8c-8038-b1eb6449d67f.jpeg)
