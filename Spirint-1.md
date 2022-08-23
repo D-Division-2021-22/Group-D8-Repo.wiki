@@ -14,5 +14,5 @@
 
 
 ## Explanation
-conveyor belt has 60 rpm dc motor as the dc motor runs the roller rotates by the help of belt the other roller also rotates .This is mechanism of the conveyor belt. 
+conveyor belt has 45 rpm dc motor as the dc motor runs the roller rotates by the help of belt the other roller also rotates .This is mechanism of the conveyor belt. 
 There is a IR sensor and a RGB sensor . The IR sensor senses the object and stops the conveyor belt for about 10 seconds in this delay time the RGB sensor on the sensing rod detects the color of the fruit then according to the color of the fruit if green the servo 1 rotates at an angle of 60 degree then moves the fruit to the green box .If the fruit is blue color  the servo 2 rotates at an angle of 60 degree then moves the fruit to the blue box and if it is red color fruit the fruit directly goes into the container.
