@@ -15,4 +15,5 @@
 
 ## Explanation
 conveyor belt has 60 rpm dc motor as the dc motor runs the roller rotates by the help of belt the other roller also rotates .This is mechanism of the conveyor belt. 
-the RGB sensor on the sensing rod detects the color of the fruit then according to the color of the fruit if green the servo 1 rotates at an angle of 180 degree then moves the fruit to the green box .If the fruit is redcolor  the servo 2 rotates at an angle of 180 degree then moves the fruit to the blue box and if it is blue color fruit the fruit directly goes into the container.
+the RGB sensor on the sensing rod detects the color of the fruit then according to the color of the fruit if green the servo 1 rotates at an angle of 180 degree then moves the fruit to the green box .If the fruit is redcolor  the servo 2 rotates at an angle of 180 degree then moves the fruit to the red
+box and if it is blue color fruit the fruit directly goes into the container.
