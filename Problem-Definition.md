@@ -3,7 +3,7 @@ Fruit vendor wants a machine which will be able to sort the fruits based on colo
 ## 1.1Question and Answer
 |Sl.No|Question|Answer|Objectives/Function/Constraint|
 |-----|--------|------|-------------------------------|
-|01|What kind of machine do you want?|Sorting of fruits based on color or weight|Objective|
+|01|What kind of machine do you want?What kind of machine do you want?|Sorting of fruits based on color or weight|Objective|
 |02|should the machine be automatic or manual?|Semi-automatic|Objectives|
 |03|What basis the sorting should be done?|Based on colour|Objectives|
 |04|What should be size of machine?|Dimension:2ft x 2ft x 2ft.|Constraint|
